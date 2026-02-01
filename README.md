@@ -1,0 +1,49 @@
+# Voice-Vault (text-to-speech)
+
+VoiceVault is a full-stack serverless web application that converts text files into audio files using AWS cloud services. Users upload text files through a web interface, which are automatically processed and converted into audio files stored securely in the cloud and made available for download.
+
+Live Demo: https://d4qejj20t2b30.cloudfront.net/
+
+## Features
+
+- Upload text files through a web interface
+- Automatic text-to-audio conversion using AWS Lambda
+- Secure storage using separate S3 input and output buckets
+- Download generated audio files via pre-signed URLs
+- Time-limited (1-hour) access to private resources for improved security
+- Scalable, fully serverless architecture
+
+## Tech Stack
+
+**Frontend:** React, Vite, JavaScript
+
+**Backend + Cloud:**
+
+- AWS Lambda
+- Amazon S3 (Input & Output Buckets)
+- Amazon API Gateway
+- AWS IAM
+- AWS CloudFront
+- AWS CloudWatch
+
+## System Architecture
+
+<img src='./src/assets/images/voicevault_diagram.png' title='Architecture Diagram' alt='architecture-diagram' />
+
+## Security
+
+- Pre-signed URLs are used for uploads and downloads
+- URLs expire after 1 hour, limiting access to private S3 resources
+- IAM roles enforce least-privilege access
+- No AWS credentials are exposed on the client side
+
+## Deployment
+
+- Frontend deployed on AWS S3
+- Content delivered via AWS CloudFront for low-latency access
+- Backend implemented using AWS Lambda and API Gateway
+- Logging and monitoring handled with AWS CloudWatch
+
+## License
+
+[MIT](https://github.com/something0412/Portfolio_Website/blob/main/LICENSE)

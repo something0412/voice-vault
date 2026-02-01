@@ -1,0 +1,50 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.uploader{
+  display: flex;
+  flex-direction: column;
+  background-color: #2633A8;
+  padding: 30px 50px 30px 50px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  min-height: 550px;
+}
+.addFiles{
+  font-size: 20px; 
+  padding: 10px;
+  /* background: #A78BFA; */
+  background: #49E3E8;
+  color: #1E2A78;
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  transition: 0.2s ease;
+}
+
+.addFiles:hover{
+  cursor: pointer;
+}
+
+.downloader{
+  display: flex;
+  flex-direction: column;
+  margin-top: 70px;
+  padding: 30px 50px 30px 50px;
+  background-color: #2633A8;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  min-height: 550px;
+  max-height: 700px;
+}
+.downloader > ul{
+  flex: 1;
+  justify-items: left;
+  list-style: none;
+  overflow-y: scroll;
+  margin: 0;
+  padding: 0 50px;
+}

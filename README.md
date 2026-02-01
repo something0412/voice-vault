@@ -44,6 +44,22 @@ Live Demo: https://d4qejj20t2b30.cloudfront.net/
 - Backend implemented using AWS Lambda and API Gateway
 - Logging and monitoring handled with AWS CloudWatch
 
+## What I Learned
+
+- Designing event-driven serverless architectures
+- Implementing secure file uploads and downloads using S3 pre-signed URLs
+- Integrating React frontends with AWS API Gateway
+- Automating file processing with S3-triggered Lambda functions
+- Managing cloud permissions, logging, and monitoring with IAM and CloudWatch
+
+## Future Improvements
+
+- Support for additional file formats
+- Use AI to convert different types of lecture notes into natural speech scripts
+- User authentication and file history
+- Metadata storage using DynamoDB
+- UI/UX enhancements
+
 ## License
 
-[MIT](https://github.com/something0412/Portfolio_Website/blob/main/LICENSE)
+[MIT](https://github.com/something0412/voice-vault/blob/main/LICENSE)
